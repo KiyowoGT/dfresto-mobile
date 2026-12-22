@@ -1,0 +1,22 @@
+{
+  "@@locale": "id",
+  "appTitle": "D'Fresto POS",
+  "navDashboard": "Beranda",
+  "navPos": "Kasir",
+  "navStock": "Stok",
+  "navMenu": "Menu",
+  "navExpenses": "Biaya",
+  "navAnalytics": "Laporan",
+  "navUsers": "Pengguna",
+  "navSettings": "Pengaturan",
+  "darkMode": "Mode Gelap",
+  "language": "Bahasa Aplikasi",
+  "aboutApp": "Tentang Aplikasi",
+  "changePassword": "Ganti Password Saya",
+  "deleteAccount": "Hapus Akun & Data",
+  "logout": "Keluar dari Akun (Logout)",
+  "loginTitle": "Masuk ke Kasir",
+  "loginButton": "Masuk",
+  "posCart": "Keranjang",
+  "posPay": "Bayar"
+}

@@ -1,0 +1,22 @@
+{
+  "@@locale": "en",
+  "appTitle": "D'Fresto POS",
+  "navDashboard": "Home",
+  "navPos": "Cashier",
+  "navStock": "Stock",
+  "navMenu": "Menu",
+  "navExpenses": "Expenses",
+  "navAnalytics": "Reports",
+  "navUsers": "Users",
+  "navSettings": "Settings",
+  "darkMode": "Dark Mode",
+  "language": "App Language",
+  "aboutApp": "About App",
+  "changePassword": "Change My Password",
+  "deleteAccount": "Delete Account & Data",
+  "logout": "Sign Out (Logout)",
+  "loginTitle": "Sign In to POS",
+  "loginButton": "Sign In",
+  "posCart": "Cart",
+  "posPay": "Pay"
+}

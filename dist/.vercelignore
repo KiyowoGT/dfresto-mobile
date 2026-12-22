@@ -1,0 +1,5 @@
+ppt/
+serve.sh
+build-release.sh
+.env
+.env.*

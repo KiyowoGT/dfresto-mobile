@@ -1,0 +1,10 @@
+{
+  "latest_version": "1.4.5",
+  "build_number": 27,
+  "download_url": "https://dfresto-pos.vercel.app/dfresto.apk",
+  "changelog": "Fitur Struk Thermal lengkap (pratinjau struk, cetak/simpan PDF, bagikan PNG/teks/salin clipboard, serta pengaturan identitas struk di Pengaturan).",
+  "released_at": "2026-12-22",
+  "sha256": "908e0b46509f138367d0f0a0002a9b95d8c2992645b91158e0b6d00ac6626e96",
+  "download_url_32bit": "https://dfresto-pos.vercel.app/dfresto-32bit.apk",
+  "sha256_32bit": "502d135ff6986446aa93b5779b5e5bb0a51822e2714a5296044dace086c92e1a"
+}

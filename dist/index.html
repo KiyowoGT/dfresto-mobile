@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unduh D'Fresto POS 1.4.5</title>
+  <meta name="description" content="Aplikasi kasir offline-first untuk warung dan resto. Unduh versi terbaru.">
+  <style>
+    :root { --bg:#0f1115; --card:#171a21; --line:#252a35; --text:#e8eaf0; --muted:#98a0b3; --brand:#e63946; --ok:#2a9d8f; }
+    * { box-sizing: border-box; }
+    body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
+      background:radial-gradient(1200px 600px at 50% -10%, #1d2130, var(--bg)); color:var(--text);
+      font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; padding:24px; }
+    .card { width:100%; max-width:520px; background:var(--card); border:1px solid var(--line);
+      border-radius:20px; padding:32px; }
+    .logo { width:56px; height:56px; border-radius:14px; background:var(--brand); display:flex;
+      align-items:center; justify-content:center; font-weight:900; font-size:22px; margin-bottom:20px; }
+    h1 { margin:0 0 8px; font-size:26px; letter-spacing:-.02em; }
+    p.sub { margin:0 0 24px; color:var(--muted); line-height:1.55; font-size:14.5px; }
+    .meta { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:24px; }
+    .pill { font-size:12.5px; padding:6px 12px; border-radius:999px; border:1px solid var(--line); color:var(--muted); }
+    .pill.v { color:#fff; background:var(--brand); border-color:var(--brand); font-weight:700; }
+    .btn { display:block; text-align:center; text-decoration:none; font-weight:800; font-size:16px;
+      padding:16px; border-radius:14px; background:var(--brand); color:#fff; }
+    .btn:active { transform:translateY(1px); }
+    .btn-secondary { display:block; text-align:center; text-decoration:none; font-weight:600; font-size:13.5px;
+      padding:12px 16px; border-radius:12px; margin-top:10px; border:1px solid var(--line);
+      color:var(--text); background:transparent; }
+    .btn-secondary:hover { border-color:var(--muted); }
+    .btn-secondary:active { transform:translateY(1px); }
+    h2 { font-size:13px; text-transform:uppercase; letter-spacing:.08em; color:var(--muted);
+      margin:28px 0 10px; }
+    ul { margin:0; padding-left:18px; color:var(--muted); font-size:14px; line-height:1.7; }
+    ol { margin:0; padding-left:18px; color:var(--muted); font-size:14px; line-height:1.7; }
+    .note { margin-top:24px; font-size:12.5px; color:var(--muted); border-top:1px solid var(--line);
+      padding-top:16px; line-height:1.6; }
+    code { background:#0b0d11; padding:2px 6px; border-radius:6px; font-size:12px; color:#cfd4e0; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="logo">DF</div>
+    <h1>D'Fresto POS</h1>
+    <p class="sub">Aplikasi kasir offline-first untuk warung makan dan resto. Data tersimpan di HP, tetap jalan tanpa sinyal.</p>
+
+    <div class="meta">
+      <span class="pill v">Versi 1.4.5</span>
+      <span class="pill">Android 8+</span>
+      <span class="pill" data-size="arm64">9,9 MB</span>
+      <span class="pill">ARM 64-bit</span>
+    </div>
+
+    <a class="btn" href="dfresto.apk" download>Unduh APK (ARM 64-bit)</a>
+    <a class="btn-secondary" href="dfresto-32bit.apk" download>Unduh versi 32-bit (<span data-size="arm32">9,5 MB</span>) — untuk HP lawas / ~2020</a>
+
+    <h2>Yang baru</h2>
+    <ul>
+      <li>Mode gelap penuh di seluruh layar, kartu, dialog, badge, dan modal kasir.</li>
+      <li>Ukuran APK jauh lebih ringkas berkat kompresi native library &amp; penghapusan aset tak terpakai.</li>
+      <li>Seluruh teks aplikasi tersedia dalam Bahasa Indonesia &amp; Bahasa Inggris.</li>
+      <li>Pemilih bahasa di Pengaturan; format rupiah dan tanggal ikut bahasa aktif.</li>
+      <li>Menu <em>Tentang Aplikasi</em> dan hapus akun staf dari Pengaturan.</li>
+    </ul>
+
+    <h2>Cara pasang</h2>
+    <ol>
+      <li>Unduh APK lewat tombol di atas.</li>
+      <li>Buka file, izinkan <em>instal dari sumber tidak dikenal</em> bila diminta.</li>
+      <li>Login <code>owner</code> / <code>owner</code>, lalu ganti kredensial.</li>
+    </ol>
+
+    <p class="note">Tombol utama untuk perangkat ARM 64-bit (<code>arm64-v8a</code>). Jika perangkat keluaran ~2020 / entry-level memakai OS 32-bit (<code>armeabi-v7a</code>) dan pemasangan ditolak, gunakan tautan versi 32-bit di atas.<br>
+    <a href="manifest.json" style="color:var(--ok)">Lihat manifest versi</a></p>
+  </main>
+</body>
+</html>
